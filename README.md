@@ -1,4 +1,4 @@
-# maf1n · Systems & infrastructure
+Systems & infrastructure
 
 I like following a request all the way from a TCP socket to the response. Lately I’ve been looking at the same path from the Linux side, using processes, sockets and logs to figure out where a service gets stuck.
 
